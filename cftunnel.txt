@@ -1,1 +1,1 @@
-https://destiny-render-owns-scenario.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
