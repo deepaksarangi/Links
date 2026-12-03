@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://advertise-fixtures-kinase-variables.trycloudflare.com/fetch
