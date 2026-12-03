@@ -1,1 +1,1 @@
-https://cost-oregon-mlb-brings.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
