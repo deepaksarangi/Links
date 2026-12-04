@@ -1,1 +1,1 @@
-https://passage-seeker-tokyo-declared.trycloudflare.com/fetch
+https://environments-automatically-macro-vanilla.trycloudflare.com/fetch
