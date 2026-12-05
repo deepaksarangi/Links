@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://potato-constitutes-vocals-perspectives.trycloudflare.com/fetch
