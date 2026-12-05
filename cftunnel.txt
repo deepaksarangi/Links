@@ -1,1 +1,1 @@
-https://environments-automatically-macro-vanilla.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
