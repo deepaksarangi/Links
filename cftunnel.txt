@@ -1,1 +1,1 @@
-https://tone-paris-kde-pickup.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
