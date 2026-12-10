@@ -1,1 +1,1 @@
-https://competitions-college-ones-configurations.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
