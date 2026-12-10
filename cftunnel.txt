@@ -1,1 +1,1 @@
-https://named-tricks-for-ireland.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
