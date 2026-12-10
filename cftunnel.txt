@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://candidate-average-comment-fuel.trycloudflare.com/fetch
