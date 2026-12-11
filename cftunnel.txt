@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://tales-dayton-studying-quickly.trycloudflare.com/fetch
