@@ -1,1 +1,1 @@
-https://neutral-fighter-contributors-bucks.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
