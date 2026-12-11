@@ -1,1 +1,1 @@
-https://implementing-intended-everywhere-hills.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
