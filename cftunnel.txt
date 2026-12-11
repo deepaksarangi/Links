@@ -1,1 +1,1 @@
-https://camcorder-their-hero-involvement.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
