@@ -1,1 +1,1 @@
-https://lawn-mercury-skip-cache.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
