@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://moscow-unavailable-cutting-king.trycloudflare.com/fetch
