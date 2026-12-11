@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://sign-traditional-reel-subscriptions.trycloudflare.com/fetch
