@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://persons-qualities-bundle-commodities.trycloudflare.com/fetch
