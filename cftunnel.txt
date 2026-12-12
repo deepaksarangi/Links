@@ -1,1 +1,1 @@
-https://tropical-reform-research-architects.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
