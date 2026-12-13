@@ -1,1 +1,1 @@
-https://feel-able-cute-acc.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
