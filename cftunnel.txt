@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://hands-veterinary-name-trans.trycloudflare.com/fetch
