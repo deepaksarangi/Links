@@ -1,1 +1,1 @@
-https://smaller-ultimately-beverages-suited.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
