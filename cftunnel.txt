@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://sip-joshua-formal-zinc.trycloudflare.com/fetch
