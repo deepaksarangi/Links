@@ -1,1 +1,1 @@
-https://eco-labs-amino-sent.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
