@@ -1,1 +1,1 @@
-https://mainly-singh-optimize-beer.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
