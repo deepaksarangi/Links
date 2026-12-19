@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://protocols-bin-attorney-micro.trycloudflare.com/fetch
