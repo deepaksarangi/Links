@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://refugees-sweet-waiting-americans.trycloudflare.com/fetch
