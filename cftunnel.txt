@@ -1,1 +1,1 @@
-https://berkeley-investments-functions-loud.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
