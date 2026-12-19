@@ -1,1 +1,1 @@
-https://saturn-discrimination-spreading-radius.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
