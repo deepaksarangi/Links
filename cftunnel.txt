@@ -1,1 +1,1 @@
-https://api.trycloudflare.com/fetch
+https://concerned-bailey-mailing-has.trycloudflare.com/fetch
