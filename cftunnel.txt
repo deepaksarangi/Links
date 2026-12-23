@@ -1,1 +1,1 @@
-https://owns-keyboard-practice-writers.trycloudflare.com/fetch
+https://api.trycloudflare.com/fetch
